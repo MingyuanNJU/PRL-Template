@@ -1,0 +1,139 @@
+\documentclass[floatfix,groupedaddress,superscriptaddress,aps,showpacs,amsmath,amssymb,floatfix, prx, longbibliography, twocolumn,a4]{revtex4-2}
+
+\usepackage{graphicx,float}% Include figure files
+\usepackage{subfigure}
+\usepackage{dcolumn}% Align table columns on decimal point
+\usepackage{bm}% bold math
+\usepackage{mathrsfs}
+\usepackage{txfonts}
+\usepackage{CJK}
+\usepackage[amsmath]{SIunits}
+\usepackage{epsfig}
+\usepackage{epstopdf}
+\usepackage{lipsum}
+\usepackage{color}
+%\usepackage{authblk}
+\usepackage{placeins}
+%\usepackage[sort,numbers,compress]{natbib}
+
+\usepackage[colorlinks,
+linkcolor=blue,
+anchorcolor=blue,
+citecolor=blue,
+filecolor=blue,
+menucolor=blue,
+runcolor=blue,
+urlcolor=blue,
+frenchlinks=blue]{hyperref}
+
+%%beginn chinesisch
+
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle #1|}
+\allowdisplaybreaks[2]
+\newenvironment{SChinese}{%
+\CJKfamily{gbsn}%
+\CJKtilde
+\CJKnospace}{}
+\allowdisplaybreaks[2]
+
+
+\begin{document}
+
+\begin{CJK}{UTF8}{}
+  \begin{SChinese}
+
+
+    \title{Your Paper Title Here}
+
+    \author{Author One}
+    \affiliation{Department, University, City Zipcode, Country}
+
+    \author{Author Two}
+    \affiliation{Department, University, City Zipcode, Country}
+
+    \author{Corresponding Author}
+    \email{corresponding@email.com}
+    \affiliation{Department, University, City Zipcode, Country}
+
+
+    \date{\today}
+
+    \begin{abstract}
+      % Write your abstract here. Typically 100-200 words for PRL.
+    \end{abstract}
+
+    \maketitle
+
+  \end{SChinese}
+\end{CJK}
+
+%Introduction
+\emph{Introduction}.---
+% Introduce the background, motivation, and main results.
+
+%
+\begin{figure}
+  \centering
+  \includegraphics[width=1.0\linewidth]{Figure1.jpg} \\
+  \caption{(a) Description of panel (a). (b) Description of panel (b).}
+  \label{fig:FIG1}
+\end{figure}
+%
+
+% Model / Theory
+\emph{System and model}.---
+% Describe the physical system and theoretical model.
+
+%
+\begin{equation}\label{eq:Hamiltonian}
+  H = \text{Your Hamiltonian here}
+\end{equation}
+%
+
+% Results
+\emph{Results}.---
+% Present main results, band structures, spectra, etc.
+
+%
+\begin{figure}
+  \centering
+  \includegraphics[width=1.0\linewidth]{Figure2.jpg} \\
+  \caption{(a) Description. (b) Description.}
+  \label{fig:FIG2}
+\end{figure}
+%
+
+\begin{figure}
+  \centering
+  \includegraphics[width=1.0\linewidth]{Figure3.jpg} \\
+  \caption{(a) Description. (b) Description.}
+  \label{fig:FIG3}
+\end{figure}
+
+% Application / Implementation
+\emph{Implementation.}---
+% Describe experimental parameters and feasibility.
+
+%
+\begin{figure}
+  \centering
+  \includegraphics[width=1.0\linewidth]{Figure4.jpg} \\
+  \caption{(a) Description. (b) Description.}
+  \label{fig:FIG4}
+\end{figure}
+%
+
+% Conclusion
+\emph{Discussion and conclusion.}---
+% Summarize main findings and outlook.
+
+
+% Acknowledgments (write as plain text, no \section command)
+% This work is supported by ...
+
+\bibliography{Reference}
+
+
+\end{document}
+%
